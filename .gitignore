@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.pytest_cache/
+.ruff_cache/
+db.sqlite3
+media/
+staticfiles/
+*.log
+models/*.pt
+models/*.onnx
+models/*.engine

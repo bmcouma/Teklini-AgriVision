@@ -1,0 +1,23 @@
+{
+  "model_path": "best.pt",
+  "class_names": ["green", "half_ripened", "fully_ripened"],
+
+  "_comment_harvest_days": "Estimated number of days from CURRENT stage until ready to harvest. Based on typical tomato ripening research (adjust for your variety/climate).",
+  "harvest_days": {
+    "green": 14,
+    "half_ripened": 6,
+    "fully_ripened": 0
+  },
+
+  "confidence_threshold": 0.25,
+  "tracker": "bytetrack.yaml",
+
+  "_comment_display": "Visual settings for the live overlay",
+  "box_colors_bgr": {
+    "green": [0, 200, 0],
+    "half_ripened": [0, 165, 255],
+    "fully_ripened": [0, 0, 255]
+  },
+
+  "output_report_path": "tomato_harvest_report.csv"
+}
