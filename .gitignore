@@ -12,3 +12,4 @@ staticfiles/
 models/*.pt
 models/*.onnx
 models/*.engine
+*.pt
